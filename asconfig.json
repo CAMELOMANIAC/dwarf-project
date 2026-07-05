@@ -1,0 +1,25 @@
+{
+  "targets": {
+    "debug": {
+      "outFile": "public/game.debug.wasm",
+      "textFile": "public/game.debug.wat",
+      "sourceMap": true,
+      "debug": true
+    },
+    "release": {
+      "outFile": "public/game.wasm",
+      "textFile": "public/game.wat",
+      "optimizeLevel": 3,
+      "shrinkLevel": 0,
+      "converge": true,
+      "noAssert": true
+    }
+  },
+  "options": {
+    "bindings": "none",
+    "enable": ["threads"],
+    "importMemory": true,
+    "sharedMemory": true,
+    "maximumMemory": 512
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "extends": "assemblyscript/std/tsconfig.json",
+  "include": [
+    "./**/*.ts"
+  ]
+}
